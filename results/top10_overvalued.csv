@@ -1,0 +1,11 @@
+name,age,position,league,minutes_played_12m,market_value_in_eur,predicted_value_eur,ratio_pred_to_actual
+Emmanuel Fernandez,24.5,Defender,SC1,2265.0,18000000,499000.0,0.03
+Julián Araujo,24.8,Defender,SC1,1262.0,8000000,390000.0,0.05
+Jakub Kiwior,26.3,Defender,PO1,2834.0,35000000,2116000.0,0.06
+Youssef Chermiti,22.0,Attack,SC1,2220.0,15000000,1215000.0,0.08
+Jérémy Jacquet,20.9,Defender,FR1,1673.0,55000000,4867000.0,0.09
+Joane Gadou,19.4,Defender,Other,990.0,20000000,1794000.0,0.09
+Sebastian Tounekti,23.9,Attack,SC1,2478.0,5000000,478000.0,0.1
+Kieron Bowie,23.7,Attack,SC1,3437.0,7000000,700000.0,0.1
+Ibrahima Ba,21.0,Defender,PO1,1655.0,12000000,1255000.0,0.1
+Christ Inao Oulaï,20.1,Midfield,TR1,2078.0,23000000,2388000.0,0.1

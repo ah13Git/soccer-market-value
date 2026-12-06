@@ -1,0 +1,4 @@
+feature set,n features,RMSE (log),R2 (log),MAE (EUR),Median abs error (EUR)
+Profile only,8,1.1303,0.3859,8304424.0,2997433.0
+Stats only,18,0.9523,0.5641,6605220.0,2798727.0
+Profile + stats,26,0.5964,0.829,4239502.0,1641400.0

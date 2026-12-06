@@ -1,0 +1,11 @@
+name,age,position,league,minutes_played_12m,market_value_in_eur,predicted_value_eur,ratio_pred_to_actual
+Lorenzo Montipò,30.3,Goalkeeper,IT1,3240.0,1200000,8362000.0,6.97
+Domagoj Bradarić,26.5,Defender,IT1,2052.0,1500000,6532000.0,4.35
+Lassana Coulibaly,30.1,Midfield,IT1,3092.0,2200000,9455000.0,4.3
+Mario Pašalić,31.3,Midfield,IT1,2771.0,6000000,25631000.0,4.27
+Álex Berenguer,30.9,Attack,ES1,2821.0,4000000,16398000.0,4.1
+Temirkan Sundukov,24.7,Defender,RU1,3008.0,1000000,3737000.0,3.74
+Gorka Guruzeta,29.7,Attack,ES1,3282.0,5000000,17369000.0,3.47
+Nikolay Rasskazov,28.4,Defender,RU1,2306.0,1200000,3906000.0,3.26
+Ramy Bensebaini,31.1,Defender,L1,3236.0,7000000,22218000.0,3.17
+Otto Rosengren,22.5,Midfield,Other,950.0,2500000,7788000.0,3.12

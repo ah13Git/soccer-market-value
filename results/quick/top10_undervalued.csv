@@ -1,0 +1,11 @@
+name,age,position,league,minutes_played_12m,market_value_in_eur,predicted_value_eur,ratio_pred_to_actual
+Lorenzo Montipò,30.3,Goalkeeper,IT1,3240.0,1200000,5465000.0,4.55
+Raúl Moro,23.5,Attack,ES1,1468.0,3500000,12702000.0,3.63
+David Møller Wolfe,24.1,Defender,GB1,1320.0,8000000,27519000.0,3.44
+Javi Galán,31.5,Defender,ES1,2286.0,1800000,6149000.0,3.42
+Álex Berenguer,30.9,Attack,ES1,2821.0,4000000,13569000.0,3.39
+Domagoj Bradarić,26.5,Defender,IT1,2052.0,1500000,4976000.0,3.32
+Gorka Guruzeta,29.7,Attack,ES1,3282.0,5000000,16352000.0,3.27
+Djibril Sidibé,33.8,Defender,FR1,2147.0,1000000,3063000.0,3.06
+Luis Vázquez,25.1,Attack,ES1,2047.0,2500000,7466000.0,2.99
+Clément Lenglet,31.0,Defender,ES1,1862.0,4000000,11717000.0,2.93

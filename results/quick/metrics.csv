@@ -1,0 +1,5 @@
+model,val RMSE (log),RMSE (log),R2 (log),MAE (EUR),Median abs error (EUR)
+Median baseline,1.4594,1.4633,-0.0292,10246089.0,3400000.0
+Linear regression (Ridge),0.7896,0.7689,0.7158,5960038.0,2063016.0
+Random forest,0.6517,0.633,0.8074,4683312.0,1678136.0
+XGBoost,0.6088,0.5964,0.829,4239502.0,1641400.0

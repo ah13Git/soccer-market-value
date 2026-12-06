@@ -1,0 +1,51 @@
+league,rank,name,age,position,minutes_played_12m,market_value_in_eur,predicted_value_eur,ratio_pred_to_actual
+Premier League,1,Rodri,29.9,Midfield,2293.0,50000000,14687000.0,0.29
+Premier League,2,Leif Davis,25.9,Defender,1576.0,20000000,6013000.0,0.3
+Premier League,3,Rico Henry,28.9,Defender,1755.0,13000000,4074000.0,0.31
+Premier League,4,Eliezer Mayenda,21.1,Attack,943.0,16000000,5483000.0,0.34
+Premier League,5,Ayden Heaven,19.7,Defender,987.0,30000000,10305000.0,0.34
+Premier League,6,Stefan Ortega,33.6,Goalkeeper,1020.0,4000000,1390000.0,0.35
+Premier League,7,Lisandro Martínez,28.4,Defender,1310.0,40000000,14861000.0,0.37
+Premier League,8,Alexander Isak,26.7,Attack,1032.0,85000000,32096000.0,0.38
+Premier League,9,Flynn Downes,26.9,Midfield,1102.0,12000000,4519000.0,0.38
+Premier League,10,Igor Thiago,24.9,Attack,3437.0,65000000,24554000.0,0.38
+LaLiga,1,Jon Gorrotxategi,24.3,Midfield,2636.0,25000000,4721000.0,0.19
+LaLiga,2,Nelson Deossa,26.3,Midfield,1491.0,9000000,1966000.0,0.22
+LaLiga,3,Miguel Román,23.4,Midfield,2003.0,15000000,3447000.0,0.23
+LaLiga,4,Yáser Asprilla,22.5,Attack,1015.0,14000000,3381000.0,0.24
+LaLiga,5,Obed Vargas,20.8,Midfield,1017.0,10000000,2619000.0,0.26
+LaLiga,6,Andrei Rațiu,28.0,Defender,2954.0,18000000,4968000.0,0.28
+LaLiga,7,Carlos Álvarez,22.8,Midfield,1898.0,15000000,4926000.0,0.33
+LaLiga,8,Oso,22.9,Defender,1648.0,10000000,3429000.0,0.34
+LaLiga,9,Rodrigo Mendoza,21.2,Midfield,1597.0,20000000,7064000.0,0.35
+LaLiga,10,David Affengruber,25.2,Defender,3096.0,20000000,7323000.0,0.37
+Serie A,1,Torbjørn Heggem,27.4,Defender,2871.0,13000000,2211000.0,0.17
+Serie A,2,Josep Martínez,28.0,Goalkeeper,900.0,10000000,1817000.0,0.18
+Serie A,3,Jayden Addai,20.8,Attack,918.0,20000000,4793000.0,0.24
+Serie A,4,Oumar Solet,26.3,Defender,3222.0,23000000,6013000.0,0.26
+Serie A,5,Oliver Provstgaard,23.0,Defender,1570.0,16000000,4101000.0,0.26
+Serie A,6,Daniele Ghilardi,23.4,Defender,1536.0,18000000,4766000.0,0.26
+Serie A,7,Edoardo Motta,21.4,Goalkeeper,1020.0,8000000,2074000.0,0.26
+Serie A,8,Niclas Füllkrug,33.3,Attack,1060.0,3500000,1137000.0,0.32
+Serie A,9,Pervis Estupiñán,28.4,Defender,1303.0,12000000,3914000.0,0.33
+Serie A,10,Koni De Winter,24.0,Defender,2047.0,23000000,7623000.0,0.33
+Bundesliga,1,Albian Hajdari,23.0,Defender,2583.0,25000000,5160000.0,0.21
+Bundesliga,2,Hiroki Ito,27.0,Defender,1048.0,18000000,4079000.0,0.23
+Bundesliga,3,Castello Lukeba,23.4,Defender,2447.0,50000000,13023000.0,0.26
+Bundesliga,4,Maarten Vandevoordt,24.2,Goalkeeper,1411.0,15000000,4085000.0,0.27
+Bundesliga,5,Nikolas Nartey,26.3,Midfield,1491.0,10000000,3077000.0,0.31
+Bundesliga,6,Assan Ouédraogo,20.0,Midfield,960.0,28000000,9095000.0,0.32
+Bundesliga,7,Kaishu Sano,25.4,Midfield,3420.0,40000000,13120000.0,0.33
+Bundesliga,8,Robin Hranac,26.3,Defender,2423.0,10000000,3421000.0,0.34
+Bundesliga,9,Tim Lemperle,24.3,Attack,2112.0,17000000,6073000.0,0.36
+Bundesliga,10,Leon Avdullahu,22.3,Midfield,3048.0,30000000,10694000.0,0.36
+Ligue 1,1,Mamadou Sangaré,23.9,Midfield,2537.0,40000000,5171000.0,0.13
+Ligue 1,2,Jérémy Jacquet,20.9,Defender,1673.0,55000000,8498000.0,0.15
+Ligue 1,3,Samson Baidoo,22.2,Defender,1827.0,25000000,5106000.0,0.2
+Ligue 1,4,Alidu Seidu,26.0,Defender,1185.0,6000000,1631000.0,0.27
+Ligue 1,5,Obed Nkambadio,23.3,Goalkeeper,1080.0,5000000,1433000.0,0.29
+Ligue 1,6,Dayann Methalie,20.3,Defender,1884.0,18000000,5331000.0,0.3
+Ligue 1,7,Malang Sarr,27.4,Defender,2925.0,20000000,6242000.0,0.31
+Ligue 1,8,Tyler Morton,23.6,Midfield,3162.0,30000000,9312000.0,0.31
+Ligue 1,9,Tiago Santos,23.9,Defender,1277.0,10000000,3228000.0,0.32
+Ligue 1,10,Saud Abdulhamid,26.9,Defender,1345.0,9000000,3015000.0,0.33

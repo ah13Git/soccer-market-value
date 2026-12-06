@@ -1,0 +1,91 @@
+,mean_abs_shap
+big5_league,0.514
+age,0.3967
+apps_12m,0.1913
+intl_minutes_12m,0.1638
+minutes_played_career,0.1504
+minutes_played_12m,0.1447
+goals_career,0.1238
+apps_prev12m,0.0902
+apps_career,0.0829
+league_Other,0.0738
+goals_12m,0.07
+league_GB1,0.0682
+league_SC1,0.0538
+assists_12m,0.0528
+minutes_per_app_12m,0.0483
+minutes_played_prev12m,0.0398
+position_Attack,0.0322
+assists_prev12m,0.029
+league_DK1,0.0289
+citizenship_Ukraine,0.0278
+league_RU1,0.0277
+goals_prev12m,0.0218
+league_BE1,0.0207
+goals_p90_12m,0.0202
+league_GR1,0.0201
+league_UKR1,0.0199
+height_in_cm,0.0194
+league_TR1,0.0191
+citizenship_Brazil,0.0183
+assists_p90_12m,0.0168
+citizenship_Other,0.0161
+citizenship_Greece,0.0159
+sub_position_Centre-Forward,0.0154
+citizenship_Denmark,0.0145
+sub_position_Centre-Back,0.0145
+citizenship_Argentina,0.013
+league_FR1,0.0126
+citizenship_Russia,0.0122
+league_PO1,0.012
+citizenship_England,0.0111
+position_Goalkeeper,0.011
+league_NL1,0.0109
+citizenship_Netherlands,0.0103
+sub_position_Defensive Midfield,0.01
+citizenship_Scotland,0.0097
+minutes_trend,0.0096
+yellow_cards_12m,0.0093
+citizenship_Türkiye,0.0084
+foot_missing,0.0078
+citizenship_Croatia,0.0069
+sub_position_Right-Back,0.0057
+citizenship_Norway,0.0053
+citizenship_Turkey,0.0044
+position_Midfield,0.0042
+citizenship_Spain,0.0042
+citizenship_Belgium,0.0041
+league_IT1,0.0035
+league_L1,0.0035
+citizenship_Switzerland,0.0034
+citizenship_Poland,0.0032
+citizenship_Sweden,0.0031
+sub_position_Central Midfield,0.003
+citizenship_Austria,0.003
+league_ES1,0.0028
+sub_position_Attacking Midfield,0.0028
+citizenship_Portugal,0.0027
+sub_position_Goalkeeper,0.0025
+citizenship_Germany,0.0021
+citizenship_Serbia,0.0019
+position_Defender,0.0018
+citizenship_Cote d'Ivoire,0.0018
+foot_left,0.0018
+sub_position_Left Midfield,0.0017
+sub_position_Left-Back,0.0015
+sub_position_Right Midfield,0.0012
+foot_right,0.0012
+citizenship_France,0.0012
+citizenship_Italy,0.001
+citizenship_Ghana,0.001
+sub_position_Left Winger,0.0009
+sub_position_Right Winger,0.0009
+foot_both,0.0007
+sub_position_Second Striker,0.0004
+citizenship_Morocco,0.0004
+citizenship_Nigeria,0.0004
+citizenship_Senegal,0.0004
+citizenship_Cameroon,0.0004
+red_cards_12m,0.0003
+position_Missing,0.0002
+sub_position_missing,0.0

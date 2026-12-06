@@ -1,0 +1,6 @@
+value_band,players,median_abs_pct_error,median_pred_to_actual,mean_abs_log_error
+< EUR 1M,325,50.347,1.443,0.582
+EUR 1-5M,947,33.985,1.041,0.421
+EUR 5-20M,875,33.967,0.795,0.476
+EUR 20-50M,436,31.654,0.772,0.424
+> EUR 50M,127,29.49,0.722,0.394

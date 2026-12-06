@@ -1,0 +1,5 @@
+position,players,median_abs_pct_error,median_pred_to_actual,mean_abs_log_error
+Attack,784,33.951,0.89,0.467
+Defender,950,34.76,0.923,0.446
+Goalkeeper,210,36.894,0.994,0.464
+Midfield,766,33.52,0.909,0.46

@@ -1,0 +1,51 @@
+league,rank,name,age,position,minutes_played_12m,market_value_in_eur,predicted_value_eur,ratio_pred_to_actual
+Premier League,1,David Møller Wolfe,24.1,Defender,1320.0,8000000,27519000.0,3.44
+Premier League,2,Florentino,26.8,Midfield,2535.0,16000000,41342000.0,2.58
+Premier League,3,Marcus Edwards,27.5,Attack,1257.0,6000000,14836000.0,2.47
+Premier League,4,Jacob Bruun Larsen,27.7,Attack,1167.0,4000000,8805000.0,2.2
+Premier League,5,Robert Sánchez,28.5,Goalkeeper,4856.0,22000000,47951000.0,2.18
+Premier League,6,Alejandro Garnacho,21.9,Attack,2149.0,28000000,59415000.0,2.12
+Premier League,7,Santiago Bueno,27.6,Defender,3003.0,10000000,20956000.0,2.1
+Premier League,8,Aaron Ramsdale,28.1,Goalkeeper,2023.0,12000000,24167000.0,2.01
+Premier League,9,Pedro Porro,26.7,Defender,3923.0,35000000,69925000.0,2.0
+Premier League,10,Rodrigo Bentancur,28.9,Midfield,2549.0,20000000,39301000.0,1.97
+LaLiga,1,Raúl Moro,23.5,Attack,1468.0,3500000,12702000.0,3.63
+LaLiga,2,Javi Galán,31.5,Defender,2286.0,1800000,6149000.0,3.42
+LaLiga,3,Álex Berenguer,30.9,Attack,2821.0,4000000,13569000.0,3.39
+LaLiga,4,Gorka Guruzeta,29.7,Attack,3282.0,5000000,16352000.0,3.27
+LaLiga,5,Luis Vázquez,25.1,Attack,2047.0,2500000,7466000.0,2.99
+LaLiga,6,Clément Lenglet,31.0,Defender,1862.0,4000000,11717000.0,2.93
+LaLiga,7,Aitor Paredes,26.1,Defender,2502.0,7500000,21793000.0,2.91
+LaLiga,8,Yuri Berchiche,36.3,Defender,3183.0,1000000,2745000.0,2.74
+LaLiga,9,Alfonso Pedraza,30.2,Defender,2028.0,2500000,6818000.0,2.73
+LaLiga,10,Marcos Alonso,35.4,Defender,3759.0,1200000,3215000.0,2.68
+Serie A,1,Lorenzo Montipò,30.3,Goalkeeper,3240.0,1200000,5465000.0,4.55
+Serie A,2,Domagoj Bradarić,26.5,Defender,2052.0,1500000,4976000.0,3.32
+Serie A,3,Lassana Coulibaly,30.1,Midfield,3092.0,2200000,6405000.0,2.91
+Serie A,4,Mario Pašalić,31.3,Midfield,2771.0,6000000,17423000.0,2.9
+Serie A,5,Danilo Veiga,23.7,Defender,3145.0,2500000,6774000.0,2.71
+Serie A,6,Giuseppe Pezzella,28.5,Defender,2681.0,2000000,5286000.0,2.64
+Serie A,7,Filippo Terracciano,23.3,Defender,3102.0,4500000,11343000.0,2.52
+Serie A,8,Santiago Pierotti,25.2,Attack,2743.0,4000000,9822000.0,2.46
+Serie A,9,Ylber Ramadani,30.1,Midfield,3249.0,1800000,4322000.0,2.4
+Serie A,10,Teun Koopmeiners,28.2,Midfield,2818.0,14000000,31998000.0,2.29
+Bundesliga,1,Michael Gregoritsch,32.1,Attack,1343.0,1500000,3724000.0,2.48
+Bundesliga,2,Rani Khedira,32.3,Midfield,3135.0,2000000,4797000.0,2.4
+Bundesliga,3,Lasse Rosenboom,23.9,Defender,1347.0,1200000,2886000.0,2.4
+Bundesliga,4,Michael Zetterer,30.9,Goalkeeper,2635.0,4000000,9545000.0,2.39
+Bundesliga,5,Farès Chaïbi,23.5,Midfield,2850.0,15000000,35913000.0,2.39
+Bundesliga,6,Emre Can,32.4,Defender,980.0,3000000,7151000.0,2.38
+Bundesliga,7,Aleix García,28.9,Midfield,4160.0,20000000,47183000.0,2.36
+Bundesliga,8,Arthur Theate,26.0,Defender,2984.0,17000000,39885000.0,2.35
+Bundesliga,9,Jan Schöppner,27.0,Midfield,2440.0,3000000,6690000.0,2.23
+Bundesliga,10,Ellyes Skhiri,31.0,Midfield,2244.0,5000000,11103000.0,2.22
+Ligue 1,1,Djibril Sidibé,33.8,Defender,2147.0,1000000,3063000.0,3.06
+Ligue 1,2,Ludovic Ajorque,32.3,Attack,2824.0,3000000,8748000.0,2.92
+Ligue 1,3,Eric Dier,32.4,Defender,957.0,4000000,10802000.0,2.7
+Ligue 1,4,Aïssa Mandi,34.6,Defender,3698.0,1000000,2604000.0,2.6
+Ligue 1,5,Philipp Köhn,28.2,Goalkeeper,2339.0,3500000,8688000.0,2.48
+Ligue 1,6,Pierre-Emerick Aubameyang,37.0,Attack,2807.0,2500000,6048000.0,2.42
+Ligue 1,7,Sebastian Szymanski,27.1,Midfield,1773.0,12000000,26038000.0,2.17
+Ligue 1,8,Nicolas Cozza,27.4,Defender,2303.0,2500000,5287000.0,2.11
+Ligue 1,9,Kelvin Amian,28.3,Defender,1962.0,2000000,4202000.0,2.1
+Ligue 1,10,Morgan Sanson,31.8,Midfield,2141.0,3500000,7241000.0,2.07

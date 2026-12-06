@@ -1,0 +1,13 @@
+{
+  "Median baseline": {},
+  "Linear regression (Ridge)": {
+    "alpha": 1.0
+  },
+  "Random forest": {
+    "min_samples_leaf": 5
+  },
+  "XGBoost": {
+    "max_depth": 6,
+    "learning_rate": 0.1
+  }
+}

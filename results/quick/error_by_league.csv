@@ -1,0 +1,6 @@
+league_name,players,median_abs_pct_error,median_pred_to_actual,mean_abs_log_error
+Premier League,538,29.775,0.909,0.398
+Bundesliga,498,33.807,0.858,0.45
+Serie A,570,35.359,0.871,0.466
+LaLiga,582,35.702,1.085,0.461
+Ligue 1,522,38.974,0.86,0.511
