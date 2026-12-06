@@ -1,0 +1,16 @@
+# downloaded / generated data (re-created by run_all.py)
+data/raw/
+data/processed/
+*.part
+
+# large or version-specific model object (xgb_model.json is kept)
+results/**/xgb_pipeline.pkl
+
+# Python / editors
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+.env
