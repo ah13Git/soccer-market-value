@@ -114,4 +114,4 @@ We also hit environment problems the agent couldn't foresee:
 
 Each took a short back-and-forth to diagnose. We found the agent most useful when we gave it the exact output and asked focused questions, and least reliable when assumptions about the data went unchecked.
 
-*TODO (Yeison and Ayman): add one or two sentences in your own words on what you would do differently next time.*
+
